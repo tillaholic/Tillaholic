@@ -6,14 +6,14 @@
 
 ‎ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![image alt](https://github.com/tillaholic/Tillaholic/blob/f30ec3a27db142c907f7f6a0cb8ef78f27b3e92c/ivannamegif.gif) ‎ ![image alt](https://github.com/tillaholic/Tillaholic/blob/31cbff0228bb89ce02681806224a335c47cdb76a/blacksorrowgif.gif)‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎  ‎ ‎ ‎  ‎ ‎    ‎ ‎ ‎  ‎ ‎
 
-ㅤㅤㅤㅤㅤㅤㅤㅤ $\color{#87434A}{𝘾+𝙃}$ $\color{#87434A}{𝐟𝐫𝐞𝐞𝐥𝐲 -}$ $\color{#87434A}{𝐍𝐨𝐫𝐦𝐚𝐥𝐥𝐲}$ $\color{#87434A}{𝐨𝐟𝐟𝐭𝐚𝐛,}$ $\color{#87434A}{𝐬𝐨}$ $\color{#87434A}{𝙒2𝙄}$ $\color{#87434A}{( ´ ▽ ` )}$
+ㅤㅤㅤㅤㅤㅤㅤㅤ ㅤ $\color{#87434A}{𝘾+𝙃}$ $\color{#87434A}{𝐟𝐫𝐞𝐞𝐥𝐲 -}$ $\color{#87434A}{𝐍𝐨𝐫𝐦𝐚𝐥𝐥𝐲}$ $\color{#87434A}{𝐨𝐟𝐟𝐭𝐚𝐛,}$ $\color{#87434A}{𝐬𝐨}$ $\color{#87434A}{𝙒2𝙄}$
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ $\color{#87434A}{𝐁𝐌𝐅⭑.ᐟ}$
 
 ‎ ‎ ‎ ‎ ‎ ‎ ‎ㅤㅤㅤㅤㅤㅤㅤㅤ ‎ ㅤ‎ ‎ [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=r72vnb35wkrc61ubhuho3dh9f&cover_image=false&theme=natemoo-re&show_offline=true&background_color=000000&interchange=true&profanity=false&hide_remaster=false&bar_color=7c1d1d&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 ‎ 
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ (..◜ᴗ◝..) 
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ( ´ ▽ ` )
 ‎
  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎  ‎ ‎ ‎‎ 
 
