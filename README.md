@@ -1,6 +1,5 @@
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ $\color{#87434A}{𝐏𝐨𝐧𝐲𝐭𝐨𝐰𝐧'𝐬}$ $\color{#87434A}{𝙄𝙫𝙖𝙣}$ $\color{#87434A}{𝐀𝐋𝐍𝐒𝐓 !}$
-
-‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ㅤ‎ ‎ ‎ 
+ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ㅤ‎ ‎ ‎ 
 
 ‎ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![image alt](https://github.com/tillaholic/Tillaholic/blob/f30ec3a27db142c907f7f6a0cb8ef78f27b3e92c/ivannamegif.gif) ‎ ![image alt](https://github.com/tillaholic/Tillaholic/blob/31cbff0228bb89ce02681806224a335c47cdb76a/blacksorrowgif.gif)‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎  ‎ ‎ ‎  ‎ ‎    ‎ ‎ ‎  ‎ ‎
 
