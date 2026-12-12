@@ -18,10 +18,3 @@
 
 ‎ ![image alt](https://github.com/tillaholic/Tillaholic/blob/da44628f6c6d6728af4696714c2312d3b6fd88e7/download-removebg-preview__1_-removebg-preview.png)
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𝙏𝙄𝙏𝙇𝙀𝙎 :
-
-‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ [@pt-hall-of-media](https://github.com/pt-hall-of-media) [@pt-walk-of-fame](https://github.com/pt-walk-of-fame) [@pt-nominations](https://github.com/pt-nominations) [pt-contributers](https://github.com/pt-contributers)
-
-‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎‎‎ [@pt-fashion](https://github.com/pt-fashion)
-
-‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎  ‎ ‎ $\color{#87434A}{𝐓𝐡𝐚𝐧𝐤}$ $\color{#87434A}{𝐲𝐨𝐮 !!}$ $\color{#87434A}{‹𝟹}$
